@@ -1,0 +1,23 @@
+.eko-topbar {
+  background: #2db224;
+  color: #fff;
+  font-size: 13px;
+  padding: 8px 0;
+}
+
+.eko-topbar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.eko-topbar__link {
+  color: #fff;
+  font-weight: 700;
+}
+
+@media (max-width: 600px) {
+  .eko-topbar__contact { display: none; }
+}

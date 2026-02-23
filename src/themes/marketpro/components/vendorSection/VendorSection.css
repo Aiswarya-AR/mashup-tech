@@ -1,0 +1,15 @@
+.mp-vendors { padding: 48px 0; background: #fff7ed; }
+.mp-vendors__head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; }
+.mp-vendors__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 16px; }
+
+.mp-vendor-card { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 24px 16px; background: #fff; border: 1px solid #fed7aa; border-radius: 12px; position: relative; transition: all 0.25s; }
+.mp-vendor-card:hover { border-color: #f97316; box-shadow: 0 6px 20px rgba(249,115,22,0.12); transform: translateY(-3px); }
+
+.mp-vendor-card__badge { position: absolute; top: 10px; right: 10px; font-size: 10px; font-weight: 700; color: #f97316; background: #fff7ed; border: 1px solid #fed7aa; padding: 2px 6px; border-radius: 4px; }
+.mp-vendor-card__icon { font-size: 2.5rem; }
+.mp-vendor-card__name { font-size: 15px; font-weight: 700; color: #1c1917; font-family: 'Poppins', sans-serif; }
+.mp-vendor-card__cat { font-size: 12px; color: #78716c; }
+.mp-vendor-card__stats { display: flex; gap: 12px; font-size: 12px; font-weight: 600; color: #f97316; }
+.mp-vendor-card__visit { font-size: 12px; font-weight: 700; color: #f97316; margin-top: 4px; }
+
+@media (max-width: 480px) { .mp-vendors__grid { grid-template-columns: repeat(2, 1fr); } }

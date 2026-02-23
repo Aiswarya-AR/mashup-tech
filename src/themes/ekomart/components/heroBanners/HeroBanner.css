@@ -1,0 +1,113 @@
+.eko-features {
+  display: flex;
+  background: #fff;
+  border-bottom: 1px solid #e5e7eb;
+  flex-wrap: wrap;
+}
+
+.eko-feature {
+  flex: 1;
+  min-width: 200px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 20px;
+  border-right: 1px solid #e5e7eb;
+}
+.eko-feature:last-child { border-right: none; }
+
+.eko-feature__icon { font-size: 1.6rem; }
+
+.eko-feature strong { display: block; font-size: 13px; font-weight: 700; color: #1a1a2e; }
+.eko-feature p { font-size: 12px; color: #6b7280; }
+
+.eko-hero__slide {
+  padding: 60px 0 40px;
+  transition: background 0.4s;
+}
+
+.eko-hero__content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.eko-hero__text { flex: 1; min-width: 280px; }
+
+.eko-hero__tag {
+  display: inline-block;
+  background: #2db224;
+  color: #fff;
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.eko-hero__title {
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  font-weight: 800;
+  line-height: 1.2;
+  color: #1a1a2e;
+  margin-bottom: 16px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.eko-hero__desc {
+  font-size: 15px;
+  color: #6b7280;
+  line-height: 1.7;
+  margin-bottom: 28px;
+  max-width: 480px;
+}
+
+.eko-btn-primary {
+  display: inline-block;
+  background: #2db224;
+  color: #fff;
+  padding: 13px 32px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 15px;
+  transition: background 0.2s, transform 0.2s;
+}
+.eko-btn-primary:hover { background: #25991e; transform: translateY(-2px); }
+
+.eko-hero__image-placeholder {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 200px;
+}
+
+.eko-hero__img-box {
+  font-size: 5rem;
+  text-align: center;
+  filter: drop-shadow(0 8px 24px rgba(0,0,0,0.15));
+  letter-spacing: 8px;
+}
+
+.eko-hero__dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 28px;
+}
+
+.eko-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #d1d5db;
+  transition: background 0.2s, transform 0.2s;
+}
+.eko-dot--active { background: #2db224; transform: scale(1.3); }
+
+@media (max-width: 640px) {
+  .eko-hero__image-placeholder { display: none; }
+  .eko-feature strong, .eko-feature p { font-size: 11px; }
+}

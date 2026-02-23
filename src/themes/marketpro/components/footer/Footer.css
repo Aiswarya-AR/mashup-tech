@@ -1,0 +1,31 @@
+.mp-footer { background: #1c1917; color: #a8a29e; padding: 56px 0 0; }
+
+.mp-footer__grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr 1.2fr; gap: 32px; padding-bottom: 40px; }
+
+.mp-footer__logo { font-size: 1.5rem; font-weight: 800; color: #fff; margin-bottom: 12px; font-family: 'Poppins', sans-serif; }
+.mp-footer__desc { font-size: 13px; line-height: 1.7; margin-bottom: 16px; }
+.mp-footer__socials { display: flex; gap: 12px; }
+.mp-footer__social { font-size: 1.3rem; transition: transform 0.2s; }
+.mp-footer__social:hover { transform: scale(1.2); }
+
+.mp-footer__heading { color: #fff; font-weight: 700; font-size: 14px; margin-bottom: 16px; }
+.mp-footer__list { display: flex; flex-direction: column; gap: 10px; }
+.mp-footer__link { color: #a8a29e; font-size: 13px; transition: color 0.2s; }
+.mp-footer__link:hover { color: #f97316; }
+
+.mp-footer__app-btns { display: flex; flex-direction: column; gap: 8px; }
+.mp-footer__app-btn { display: block; background: #292524; color: #fff; padding: 8px 14px; border-radius: 8px; font-size: 13px; font-weight: 600; text-align: center; transition: background 0.2s; }
+.mp-footer__app-btn:hover { background: #f97316; }
+
+.mp-footer__newsletter { display: flex; gap: 6px; }
+.mp-footer__input { flex: 1; padding: 8px 10px; background: #292524; border: 1px solid #44403c; border-radius: 6px; color: #fff; font-size: 13px; font-family: inherit; outline: none; }
+.mp-footer__subscribe { padding: 8px 12px; background: #f97316; color: #fff; border-radius: 6px; font-weight: 700; font-size: 12px; font-family: inherit; transition: background 0.2s; }
+.mp-footer__subscribe:hover { background: #ea6c10; }
+
+.mp-footer__bottom { border-top: 1px solid #292524; }
+.mp-footer__bottom-inner { display: flex; justify-content: space-between; align-items: center; padding: 16px; font-size: 12px; flex-wrap: wrap; gap: 8px; }
+.mp-footer__payment { color: #d6d3d1; }
+
+@media (max-width: 1024px) { .mp-footer__grid { grid-template-columns: 1fr 1fr 1fr; } }
+@media (max-width: 640px) { .mp-footer__grid { grid-template-columns: 1fr 1fr; gap: 24px; } }
+@media (max-width: 400px) { .mp-footer__grid { grid-template-columns: 1fr; } }

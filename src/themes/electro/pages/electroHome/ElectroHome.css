@@ -1,0 +1,34 @@
+.el-page { font-family: 'Inter', sans-serif; background: #f8fafc; }
+
+/* Promo Strip */
+.el-promo-strip { background: #1e293b; border-top: 1px solid #334155; padding: 14px 0; }
+.el-promo-strip__inner { display: flex; justify-content: space-around; flex-wrap: wrap; gap: 16px; }
+.el-promo-item { display: flex; align-items: center; gap: 10px; font-size: 1.5rem; }
+.el-promo-item div strong { display: block; font-size: 13px; font-weight: 700; color: #e2e8f0; }
+.el-promo-item div p { font-size: 11px; color: #64748b; }
+
+/* Deal Banner */
+.el-deal-banner { background: linear-gradient(135deg, #dc2626 0%, #991b1b); padding: 28px 0; }
+.el-deal-banner__inner { display: flex; align-items: center; gap: 32px; flex-wrap: wrap; justify-content: space-between; }
+.el-deal-banner__tag { display: inline-block; background: rgba(255,255,255,0.2); color: #fff; font-size: 12px; font-weight: 800; padding: 3px 10px; border-radius: 3px; margin-bottom: 8px; }
+.el-deal-banner h2 { font-size: 1.3rem; font-weight: 800; color: #fff; font-family: 'Poppins', sans-serif; margin-bottom: 4px; }
+.el-deal-banner p { font-size: 13px; color: #fca5a5; }
+
+.el-deal-banner__countdown { display: flex; align-items: center; gap: 8px; }
+.el-countdown-box { background: rgba(0,0,0,0.3); border-radius: 8px; padding: 10px 16px; text-align: center; min-width: 60px; }
+.el-countdown-box span { display: block; font-size: 1.8rem; font-weight: 900; color: #fff; font-family: 'Poppins', sans-serif; line-height: 1; }
+.el-countdown-box small { font-size: 10px; color: #fca5a5; text-transform: uppercase; }
+.el-countdown-sep { font-size: 2rem; font-weight: 900; color: #fff; }
+
+.el-deal-banner__cta {
+  display: inline-block;
+  background: #fff;
+  color: #dc2626;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 800;
+  font-size: 14px;
+  transition: background 0.2s;
+  white-space: nowrap;
+}
+.el-deal-banner__cta:hover { background: #fef2f2; }

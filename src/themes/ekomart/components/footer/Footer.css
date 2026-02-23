@@ -1,0 +1,35 @@
+.eko-footer { background: #1a1a2e; color: #94a3b8; padding: 56px 0 0; }
+
+.eko-footer__grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.5fr;
+  gap: 32px;
+  padding-bottom: 40px;
+}
+
+.eko-footer__logo { font-size: 1.5rem; font-weight: 800; color: #fff; margin-bottom: 12px; font-family: 'Poppins', sans-serif; }
+.eko-footer__tagline { font-size: 13px; line-height: 1.7; }
+
+.eko-footer__heading { color: #fff; font-weight: 700; margin-bottom: 16px; font-size: 15px; }
+
+.eko-footer__links { display: flex; flex-direction: column; gap: 10px; }
+.eko-footer__link { color: #94a3b8; font-size: 14px; transition: color 0.2s; }
+.eko-footer__link:hover { color: #2db224; }
+
+.eko-footer__contact { font-size: 13px; margin-bottom: 10px; line-height: 1.6; }
+.eko-footer__green-link { color: #2db224; font-weight: 600; }
+
+.eko-footer__bottom { border-top: 1px solid #2d3748; }
+.eko-footer__bottom-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 16px;
+  padding-bottom: 16px;
+  font-size: 13px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+@media (max-width: 900px) { .eko-footer__grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 480px) { .eko-footer__grid { grid-template-columns: 1fr; } }

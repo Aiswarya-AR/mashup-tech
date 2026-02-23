@@ -1,0 +1,51 @@
+{
+  "compilerOptions": {
+    /* ── Language & Module ─────────────────────────────────────────────── */
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": ["ESNext", "DOM", "DOM.Iterable"],
+
+    /* ── JSX ───────────────────────────────────────────────────────────── */
+    "jsx": "react-jsx",            // React 17+ new JSX transform (no import React needed)
+
+    /* ── Path Aliases ──────────────────────────────────────────────────── */
+    /* Must mirror resolve.alias in vite.config.js exactly */
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"],
+
+      /* Theme shortcuts for even faster imports */
+      "@ekomart/*":   ["src/themes/ekomart/*"],
+      "@marketpro/*": ["src/themes/marketpro/*"],
+      "@electro/*":   ["src/themes/electro/*"]
+    },
+
+    /* ── Auto-import & IntelliSense ────────────────────────────────────── */
+    "allowSyntheticDefaultImports": true,  // allows: import React from 'react'
+    "esModuleInterop": true,               // enables default import interop
+    "resolveJsonModule": true,             // allows: import data from './data.json'
+    "allowImportingTsExtensions": false,
+
+    /* ── Type Checking (soft — no TS, just better editor hints) ─────────  */
+    "checkJs": true,               // enables basic type checking in .js/.jsx files
+    "strict": false,               // don't enforce strict mode (plain JS project)
+    "noEmit": true,                // editor-only, Vite handles the actual build
+
+    /* ── Other ─────────────────────────────────────────────────────────── */
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true
+  },
+
+  /* Files VS Code should include for IntelliSense */
+  "include": [
+    "src/**/*.js",
+    "src/**/*.jsx",
+    "vite.config.js"
+  ],
+
+  "exclude": [
+    "node_modules",
+    "dist"
+  ]
+}

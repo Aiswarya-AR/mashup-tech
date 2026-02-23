@@ -1,0 +1,96 @@
+/* ── Countdown Timer ─────────────────────────────────────────────────────────
+   Standalone styles — works inside any parent background color.
+   The parent (DealBanner) provides the surrounding colours.
+──────────────────────────────────────────────────────────────────────────── */
+
+.cdt {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Each time unit box */
+.cdt__box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  padding: 10px 18px;
+  min-width: 64px;
+  backdrop-filter: blur(4px);
+}
+
+/* The number */
+.cdt__value {
+  display: block;
+  font-size: 2rem;
+  font-weight: 900;
+  color: #fff;
+  line-height: 1;
+  font-family: 'Poppins', sans-serif;
+  letter-spacing: 1px;
+
+  /* Flip animation triggers on key change */
+  animation: cdt-flip 0.35s ease both;
+}
+
+/* Only the seconds box gets the fast-tick emphasis */
+.cdt__value--tick {
+  animation: cdt-flip 0.35s ease both;
+}
+
+/* Label below the number */
+.cdt__label {
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.6);
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin-top: 4px;
+}
+
+/* Colon separator */
+.cdt__sep {
+  font-size: 2rem;
+  font-weight: 900;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1;
+  align-self: center;
+  margin-bottom: 14px; /* optically align with numbers (above label) */
+  animation: cdt-blink 1s step-start infinite;
+}
+
+/* Expired fallback */
+.cdt-expired {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.7);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ── Animations ───────────────────────────────────────────────────────────── */
+
+/* Flip the digit in when it changes */
+@keyframes cdt-flip {
+  0%   { opacity: 0; transform: translateY(-8px) scaleY(0.8); }
+  100% { opacity: 1; transform: translateY(0)    scaleY(1); }
+}
+
+/* Blink the colon every second */
+@keyframes cdt-blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.2; }
+}
+
+/* ── Responsive ───────────────────────────────────────────────────────────── */
+@media (max-width: 480px) {
+  .cdt__box    { min-width: 52px; padding: 8px 12px; }
+  .cdt__value  { font-size: 1.5rem; }
+  .cdt__sep    { font-size: 1.5rem; }
+}

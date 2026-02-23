@@ -1,0 +1,83 @@
+/* ─── Theme Selector ─────────────────────────────────────────────────────────── */
+.theme-selector {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 16px;
+}
+
+.selector-hero {
+  text-align: center;
+  max-width: 900px;
+  width: 100%;
+}
+
+.selector-hero h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  color: #fff;
+  margin-bottom: 12px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.selector-hero > p {
+  font-size: 1.1rem;
+  color: #94a3b8;
+  margin-bottom: 48px;
+}
+
+.theme-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+}
+
+.theme-card {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 20px;
+  padding: 36px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+}
+
+.theme-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+.ekomart-card:hover  { border-color: #22c55e; }
+.marketpro-card:hover { border-color: #f59e0b; }
+.electro-card:hover  { border-color: #3b82f6; }
+
+.card-icon { font-size: 3rem; }
+
+.theme-card h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #f1f5f9;
+  font-family: 'Poppins', sans-serif;
+}
+
+.theme-card p {
+  font-size: 0.9rem;
+  color: #94a3b8;
+}
+
+.preview-btn {
+  margin-top: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #64748b;
+  transition: color 0.2s;
+}
+
+.ekomart-card:hover  .preview-btn { color: #22c55e; }
+.marketpro-card:hover .preview-btn { color: #f59e0b; }
+.electro-card:hover  .preview-btn { color: #3b82f6; }

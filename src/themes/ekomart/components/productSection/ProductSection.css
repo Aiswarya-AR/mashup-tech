@@ -1,0 +1,43 @@
+.eko-product-section { padding: 48px 0; background: #f9fafb; }
+
+.eko-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.eko-section-title {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #1a1a2e;
+  font-family: 'Poppins', sans-serif;
+}
+
+.eko-tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+
+.eko-tab-btn {
+  padding: 6px 16px;
+  border-radius: 20px;
+  border: 1px solid #e5e7eb;
+  background: #fff;
+  font-size: 13px;
+  font-weight: 500;
+  color: #6b7280;
+  font-family: inherit;
+  transition: all 0.2s;
+}
+.eko-tab-btn:hover { border-color: #2db224; color: #2db224; }
+.eko-tab-btn--active { background: #2db224; color: #fff; border-color: #2db224; }
+
+.eko-products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+@media (max-width: 480px) {
+  .eko-products-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+}
