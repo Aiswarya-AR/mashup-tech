@@ -44,65 +44,6 @@ npm run lint
 npm run lint:fix
 ```
 
----
-
-## 📁 Project Structure
-
-```
-ecommerce-themes-vite/
-├── index.html                  ← Vite's entry HTML (at root, not /public)
-├── vite.config.js              ← Vite configuration
-├── .eslintrc.json              ← ESLint rules (Vite + React + react-refresh)
-├── .eslintignore
-├── .gitignore
-├── package.json
-├── public/
-│   └── favicon.svg
-│
-└── src/
-    ├── main.jsx                ← Vite entry point (replaces CRA's index.js)
-    ├── App.jsx                 ← Root component + React Router
-    ├── App.css                 ← Theme selector styles
-    ├── index.css               ← Global CSS reset
-    │
-    └── themes/
-        ├── ekomart/            ← 🥦 Grocery Store (green theme)
-        │   ├── components/
-        │   │   ├── TopBar.jsx/.css
-        │   │   ├── Header.jsx/.css
-        │   │   ├── HeroBanner.jsx/.css
-        │   │   ├── FeaturedCategories.jsx/.css
-        │   │   ├── ProductCard.jsx/.css
-        │   │   ├── ProductSection.jsx/.css
-        │   │   ├── BlogSection.jsx/.css
-        │   │   └── Footer.jsx/.css
-        │   └── pages/
-        │       └── EkomartHome.jsx
-        │
-        ├── marketpro/          ← 🏪 Multivendor Marketplace (orange theme)
-        │   ├── components/
-        │   │   ├── Header.jsx/.css
-        │   │   ├── HeroBanner.jsx/.css
-        │   │   ├── ProductGrid.jsx/.css
-        │   │   ├── VendorSection.jsx/.css
-        │   │   └── Footer.jsx/.css
-        │   └── pages/
-        │       ├── MarketProHome.jsx
-        │       └── MarketProHome.css
-        │
-        └── electro/            ← ⚡ Electronics Store (dark blue theme)
-            ├── components/
-            │   ├── Header.jsx/.css
-            │   ├── HeroBanner.jsx/.css
-            │   ├── ProductSection.jsx/.css
-            │   └── Footer.jsx/.css
-            └── pages/
-                ├── ElectroHome.jsx
-                └── ElectroHome.css
-```
-
----
-
 ## 🎨 Themes & Routes
 
 | Route | Theme | Colors |
